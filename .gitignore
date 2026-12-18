@@ -1,0 +1,23 @@
+# SQL Server local database files
+*.mdf
+*.ldf
+*.bak
+*.trn
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# SSMS / Visual Studio local files
+.vs/
+*.suo
+*.user
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local source material (kept on disk, not part of the published project)
+SQL Exercise -01.pdf
